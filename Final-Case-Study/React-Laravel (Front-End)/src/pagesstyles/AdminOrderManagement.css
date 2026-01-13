@@ -1,0 +1,145 @@
+/* src/pagesstyles/AdminOrderManagement.css */
+
+/* --- General Layout & Typography --- */
+.admin-page-container {
+    padding: 30px 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-header {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* --- Card & Loading Styles --- */
+.admin-card.order-table-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.admin-loading, .no-orders-message {
+    text-align: center;
+    padding: 40px;
+    font-size: 1.1rem;
+    color: #888;
+}
+
+/* --- Table Structure --- */
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.order-table thead tr {
+    border-bottom: 2px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.order-table th {
+    padding: 15px 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.order-table td {
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    color: #444;
+    border-bottom: 1px solid #eee;
+}
+
+.order-table tbody tr:hover {
+    background-color: #fffafa; /* Light pink background on hover */
+}
+
+/* --- Status Badges --- */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    min-width: 80px;
+    text-align: center;
+}
+
+/* Color definitions */
+.status-completed {
+    background-color: #d4edda; /* Light Green */
+    color: #155724; /* Dark Green */
+}
+
+.status-processing {
+    background-color: #ffc1e3; /* Light Pink/Theme Accent */
+    color: #d63384; /* Theme Pink */
+}
+
+.status-pending {
+    background-color: #fff3cd; /* Light Yellow */
+    color: #856404; /* Dark Yellow */
+}
+
+.status-cancelled {
+    background-color: #f8d7da; /* Light Red */
+    color: #721c24; /* Dark Red */
+}
+
+/* --- Action Button --- */
+.detail-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    background: #3498db; /* Blue */
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 0.9rem;
+}
+
+.detail-btn:hover {
+    background: #2980b9;
+}
+
+/* --- Pagination Controls (Reused for consistency) --- */
+.pagination-controls {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #f0f0f0;
+    padding: 15px 0;
+}
+
+.pagination-controls span {
+    font-weight: bold;
+}
+
+.pagination-controls button {
+    padding: 8px 15px;
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.pagination-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
