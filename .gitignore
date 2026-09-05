@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+vendor/
+**/vendor/
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Logs and cache
+*.log
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+.phpunit.cache
+.npm
+
+# OS generated
+.DS_Store
+Thumbs.db
